@@ -287,4 +287,4 @@ Source 87.194.216.51 made 2,528 failed SSH logins over about a week using 140 us
 
 This was an individual project. I installed and configured Splunk, loaded and inventoried the sample data, wrote every search, chose the thresholds from the data's distribution, tested and rejected the web scanning hypothesis, built the dashboard and saved reports, investigated the top source, and wrote the triage note and this documentation.
 
-Sampuran Gill. USC, B.S. Intelligence and Cyber Operations. CompTIA Security+.
+Sampuran Gill. USC, B.A. Intelligence and Cyber Operations. CompTIA Security+.
